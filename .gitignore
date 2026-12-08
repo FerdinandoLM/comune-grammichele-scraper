@@ -1,0 +1,30 @@
+# File di stato, log e archivio generati dallo scraper
+stato.json
+*.log
+Archivio*.xlsx
+[1-6].txt
+
+# Cartelle degli allegati scaricati
+AlboPretorio/
+StoricoPretorio/
+PubbMatrimoni/
+Delibere/
+Determine/
+Ordinanze/
+allegati_matrimoni/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# IDE e sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
